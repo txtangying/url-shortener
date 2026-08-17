@@ -1,0 +1,115 @@
+{
+	"info": {
+		"_postman_id": "d823e574-a672-41c1-92d0-5a290410b64a",
+		"name": "URL Shortener",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "57469831",
+		"_collection_link": "https://txtangying-1530211.postman.co/workspace/txtangying's-Workspace~dbefe999-f143-43bf-8f4e-0dfac1750cc8/collection/57469831-d823e574-a672-41c1-92d0-5a290410b64a?action=share&source=collection_link&creator=57469831"
+	},
+	"item": [
+		{
+			"name": "生成短链接",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\"original_url\": \"https://www.jd.com\"}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/shorten",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"shorten"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "跳转短链接",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/psv7Vn",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"psv7Vn"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "查询统计信息",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/stats/psv7Vn",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"stats",
+						"psv7Vn"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "搜索短链接",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/search?prefix=ps",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"search"
+					],
+					"query": [
+						{
+							"key": "prefix",
+							"value": "ps"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
