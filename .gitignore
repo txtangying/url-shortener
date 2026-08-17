@@ -1,0 +1,11 @@
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器配置（VS Code 等）
+.vscode/
+.idea/
+
+# 本地数据库文件（可选）
+# shortener.db
