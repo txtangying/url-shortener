@@ -4,9 +4,9 @@
 
 ## 技术栈
 
-- Python 3.11
+- Python 
 - FastAPI
-- SQLite 3
+- SQLite 
 - Pydantic
 
 ## 功能特性
@@ -17,10 +17,8 @@
 - 支持按短码前缀模糊搜索
 - 统一 JSON 格式的错误返回
 
-## 快速启动
-
 ### 1. 进入项目目录
-在命令行进入项目文件夹（例如 D:\SDcode\launch）
+```在命令行进入项目文件夹（例如 D:\SDcode\launch）```
 
 ### 2. 创建虚拟环境并安装依赖
 python -m venv venv
@@ -28,7 +26,7 @@ python -m venv venv
 pip install -r requirements.txt
 
 ### 3. 启动服务
-uvicorn main:app --reload
+```uvicorn main:app --reload```
 
 ### 4. 访问接口文档
 浏览器打开 http://127.0.0.1:8000/docs ，即可在 Swagger UI 中测试所有接口。
@@ -47,3 +45,11 @@ uvicorn main:app --reload
 - **数据库**：SQLite 单表存储，字段包含 short_code（主键）、original_url、clicks、created_at
 - **路由顺序**：静态路由 /search、/stats/{code} 写在动态路由 /{short_code} 之前，避免路由被拦截
 - **SQL 查询**：搜索接口使用 LIKE ? 参数化查询拼接 % 通配符，防止 SQL 注入
+
+url-shortener/ 
+├── main.py                               # 核心入口文件，包含 API 路由与逻辑
+├── requirements.txt                      # Python 依赖包列表
+├── shortener.db                          # SQLite 数据库文件 (自动生成)
+├── .gitignore                            # Git 忽略配置
+├── README.md                             # 项目说明文档
+└── URL Shortener.postman_collection.json # Postman 测试集合
